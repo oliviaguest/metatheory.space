@@ -14,5 +14,5 @@ socials:
     github: "https://github.com/irisvanrooij"
     scholar: "https://scholar.google.co.uk/citations?hl=en&user=zKLm26IAAAAJ"
     philpapers: "https://philpeople.org/profiles/iris-van-rooij"
-    orcid: "https://orcid.org/0000-0001-6520-4635"
+    orcid: "0000-0001-6520-4635"
 ---

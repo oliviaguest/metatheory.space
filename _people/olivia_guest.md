@@ -14,5 +14,5 @@ socials:
     github: "https://github.com/oliviaguest"
     scholar: "https://scholar.google.co.uk/citations?user=ZHGrUooAAAAJ"
     philpapers: "https://philpeople.org/profiles/olivia-guest"
-    orcid: "https://orcid.org/0000-0002-1891-0972"
+    orcid: "0000-0002-1891-0972"
 ---

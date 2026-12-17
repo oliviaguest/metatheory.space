@@ -16,5 +16,5 @@ socials:
 #     github: ""
 #     scholar: ""
     philpapers: "https://philpeople.org/profiles/nina-poth"
-    orcid: "https://orcid.org/0000-0002-0216-694X"
+    orcid: "0000-0002-0216-694X"
 ---

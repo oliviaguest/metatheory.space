@@ -12,5 +12,5 @@ bio: >
 socials:
     scholar: https://scholar.google.com/citations?user=6OMLIF4AAAAJ&hl=en
     philpapers: https://philpeople.org/profiles/nancy-abigail-nunez-hernandez-2
-    orcid: https://orcid.org/0000-0002-9874-9751
+    orcid: 0000-0002-9874-9751
 ---

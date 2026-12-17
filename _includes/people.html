@@ -20,6 +20,7 @@
 
 <div class="person-anchor" id="{{ person.firstname | remove:' '}}{{ person.surname | remove:' '}}"></div>
 
+
 <div class="row person-name-socials">
     <div class="col-7-lg col-7-md col-7-sm col-12">
     <h4 class="person">
@@ -46,12 +47,13 @@
     <li class="social"><a href="{{ person.socials.philpapers }}" title="View {{ person.firstname }} {{ person.surname }}'s PhilPeople profile" style="text-decoration:none" rel="me"><i class="ai ai-philpapers" aria-hidden="true"></i></a></li>{% endif %}
 
     {% if person.socials.orcid %}
-    <li class="social"><a href="{{ person.socials.orcid }}" title="View {{ person.firstname }} {{ person.surname }}'s ORCID profile" style="text-decoration:none" rel="me"><i class="ai ai-orcid" aria-hidden="true"></i></a></li>{% endif %}
+    <li class="social"><a href="https://orcid.org/{{ person.socials.orcid }}" title="View {{ person.firstname }} {{ person.surname }}'s ORCID profile" style="text-decoration:none" rel="me"><i class="ai ai-orcid" aria-hidden="true"></i></a></li>{% endif %}
     </ul>
     </div>
     {% endif %}
-</div>
-<div class="row person-profile is-vertical-align">
+
+  </div>
+  <div class="row person-profile is-vertical-align">
   {% if person.image_path %}
   <div class="col-5-lg col-5-md col-5-sm col-5">
     <div class="frame-figure">

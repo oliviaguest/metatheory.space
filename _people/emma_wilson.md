@@ -10,6 +10,6 @@ bio: >
     <p>For more on her and her interests, see her website: <a href="https://emma-wilson.github.io/">https://emma-wilson.github.io/</a>.</p>
 socials:
     github: "https://github.com/emmawilson"
-    orcid: "https://orcid.org/0000-0002-8100-7508"
+    orcid: "0000-0002-8100-7508"
     bsky: "https://bsky.app/profile/emmawilson.eurosky.social"
 ---

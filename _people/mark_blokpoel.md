@@ -10,5 +10,5 @@ bio: >
     <p>For more on him and his interests, see his website: <a href="https://markblokpoel.com">https://markblokpoel.com</a>.</p>
 socials:
     github: "https://github.com/markblokpoel"
-    orcid: "https://orcid.org/0000-0002-1522-0343"
+    orcid: "0000-0002-1522-0343"
 ---
